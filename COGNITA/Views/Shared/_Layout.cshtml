@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Conectando Futuros</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+          rel="stylesheet" />
+
+    <link rel="icon" href="~/img/logos/ChatGPT-Image-5-de-out.-de-2025_-14_01_47 1.png" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#0D1117',
+                        'navy-dark': '#101620',
+                        'primary-blue': '#007bff',
+                        'text-light': '#C9D1D9',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    @RenderSection("Styles", required: false)
+</head>
+
+<body class="bg-dark-bg text-white font-sans pt-32 min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-navy-dark border-b border-gray-800 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+
+            <div class="text-xl font-bold">
+                <a asp-controller="Home" asp-action="Index">
+                    <img src="~/img/logos/ChatGPT-Image-5-de-out.-de-2025_-14_01_47 1.png"
+                         class="max-w-full h-auto w-24 sm:w-28 lg:w-32" />
+                </a>
+            </div>
+
+            <input type="checkbox" id="menu-toggle" class="hidden">
+
+            <label for="menu-toggle" class="lg:hidden cursor-pointer p-2 flex justify-end items-center">
+                <div id="menu-icon-bars" class="w-6 h-6 flex flex-col justify-around">
+                    <span class="block h-0.5 w-full bg-white"></span>
+                    <span class="block h-0.5 w-full bg-white"></span>
+                    <span class="block h-0.5 w-full bg-white"></span>
+                </div>
+            </label>
+
+            <nav id="navbar-menu" class="hidden lg:flex space-x-8 items-center text-lg font-medium">
+                <a asp-controller="Home" asp-action="Index" class="hover:text-primary-blue">Início</a>
+                <a asp-controller="Home" asp-action="Sobre" class="hover:text-primary-blue">Sobre</a>
+                <a asp-controller="Exercicios" asp-action="Index" class="hover:text-primary-blue">Flash Cards</a>
+
+                <a asp-controller="Home" asp-action="Cursos" class="hover:text-primary-blue">Cursos</a>
+
+                <div class="relative flex items-center">
+                    <button id="search-toggle" class="hover:text-primary-blue p-1">
+                        <i class="fas fa-search h-5 w-5"></i>
+                    </button>
+
+                    <div class="relative">
+                        <input id="search-input" type="text" autocomplete="off" placeholder="Pesquisar..."
+                               class="hidden bg-gray-900 border border-gray-700 text-white px-3 py-1 rounded
+                               focus:outline-none focus:ring-2 focus:ring-primary-blue" />
+
+                        <div id="search-results"
+                             class="hidden absolute left-0 w-72 bg-gray-900 border border-gray-700 rounded shadow-lg
+                               mt-1 max-h-80 overflow-y-auto z-[9999]"></div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div id="mobile-menu" class="absolute top-full left-0 w-full bg-navy-dark pb-4 hidden lg:hidden">
+            <a asp-controller="Home" asp-action="Index" class="block px-4 py-2 hover:bg-gray-800">Início</a>
+            <a asp-controller="Home" asp-action="Sobre" class="block px-4 py-2 hover:bg-gray-800">Sobre</a>
+            <a asp-controller="Exercicios" asp-action="Index" class="block px-4 py-2 hover:bg-gray-800">Flash Cards</a>
+            <a asp-controller="Home" asp-action="Cursos" class="block px-4 py-2 hover:bg-gray-800">Cursos</a>
+        </div>
+    </header>
+
+    <main class="flex-grow mt-32">
+        @RenderBody()
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black pt-12 pb-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+
+            <div class="text-center flex flex-col justify-center">
+                <p class="text-gray-400 max-w-xl mx-auto leading-relaxed">
+                    Toda longa jornada inicia com um primeiro passo. Aprenda com quem já trilhou o caminho.
+                </p>
+            </div>
+
+            <div class="text-center md:text-left">
+                <h4 class="text-lg font-bold mb-4">Contato</h4>
+
+                <ul class="space-y-3 text-gray-400">
+                    <li class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fas fa-envelope text-primary-blue"></i>
+                        conectandofuturo@gmail.com
+                    </li>
+                    <li class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fas fa-globe text-primary-blue"></i>
+                        programasj
+                    </li>
+                    <li class="flex items-center gap-2 justify-center md:justify-start">
+                        <i class="fab fa-youtube text-primary-blue"></i>
+                        conectando_futuros
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-gray-800 text-center text-sm text-gray-500">
+            © 2025 Conectando Futuros — Desenvolvido pelos alunos do curso de Desenvolvimento de Sistemas
+        </div>
+    </footer>
+
+    <script src="~/js/coursesData.js"></script>
+    <script src="~/js/navbar.js"></script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,54 @@
+@model COGNITA.ViewModels.QuestaoFormViewModel
+@{
+    ViewData["Title"] = "Editar Questão";
+}
+
+<section class="px-6 py-10 max-w-4xl mx-auto">
+
+    <h1 class="text-2xl font-bold mb-6">Editar questão</h1>
+
+    <form method="post">
+
+        <input type="hidden" name="Id" value="@Model.Id" />
+
+        <div class="mb-4">
+            <label>Título</label>
+            <input type="text" name="Titulo" value="@Model.Titulo" class="w-full border p-2 rounded" required />
+        </div>
+
+        <div class="mb-4">
+            <label>Conteúdo</label>
+            <textarea name="Conteudo" class="w-full border p-2 rounded h-40" required>@Model.Conteudo</textarea>
+        </div>
+
+        <div class="mb-4">
+            <label>Tags</label>
+            <input type="text"
+                   name="TagsRaw"
+                   value="@(Model.Tags != null ? string.Join(", ", Model.Tags) : "")"
+                   class="w-full border p-2 rounded" />
+        </div>
+
+        <button type="submit" class="px-4 py-2 bg-blue-600 text-white rounded">
+            Salvar Alterações
+        </button>
+
+    </form>
+
+</section>
+
+@section Scripts {
+    <script>
+        document.querySelector("form").addEventListener("submit", function () {
+            const raw = document.querySelector("input[name='TagsRaw']").value;
+            const hidden = document.createElement("input");
+            hidden.type = "hidden"; hidden.name = "Tags";
+
+            hidden.value = raw.trim().length > 0
+                ? raw.split(",").map(x => x.trim())
+                : "";
+
+            this.appendChild(hidden);
+        });
+    </script>
+}

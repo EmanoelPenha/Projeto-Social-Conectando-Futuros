@@ -1,0 +1,139 @@
+﻿@{
+    ViewData["Title"] = "Início";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/Index.css" />
+}
+
+<section class="hero-bg py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between">
+        <div class="lg:w-1/2 mb-10 lg:mb-0">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                Assista os cursos já, <br class="hidden sm:inline-block"> não perca essa oportunidade!
+            </h1>
+            <a asp-controller="Home" asp-action="Cursos"
+               class="interactive-button bg-primary-blue text-white font-bold py-3 px-6 rounded-lg hover:bg-blue-600 active:bg-blue-700 transition duration-300 inline-block">
+                VEJA OS CURSOS
+            </a>
+
+        </div>
+
+        <div class="lg:w-1/2 flex justify-center lg:justify-end">
+            <img src="~/img/—Pngtree—happy person using laptop for_14996858 1.png"
+                 alt="Homem sentado em poltrona usando notebook"
+                 class="max-w-full h-auto lg:max-w-lg">
+        </div>
+    </div>
+</section>
+
+<section id="sobre" class="py-16 px-4 sm:px-6 lg:px-8 bg-dark-bg">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12">Invista na sua aprendizagem!</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <div class="text-left p-6 bg-navy-dark rounded-lg card-shadow">
+                <div class="text-primary-blue text-4xl mb-4">🚀</div>
+                <h3 class="text-xl font-bold mb-2">Explorar novas habilidades.</h3>
+                <p class="text-text-light text-sm">
+                    Acesso a cursos feitos por alunos e para alunos, com foco em design e usabilidade.
+                </p>
+            </div>
+
+            <div class="text-left p-6 bg-navy-dark rounded-lg card-shadow">
+                <div class="text-primary-blue text-4xl mb-4">🎯</div>
+                <h3 class="text-xl font-bold mb-2">Adquira qualificações escolares.</h3>
+                <p class="text-text-light text-sm">
+                    Adquira conhecimento para o vestibular, com videoaulas e materiais criados por estudantes de Desenvolvimento de Sistemas.
+                </p>
+            </div>
+
+            <div class="text-left p-6 bg-navy-dark rounded-lg card-shadow">
+                <div class="text-primary-blue text-4xl mb-4">⭐</div>
+                <h3 class="text-xl font-bold mb-2">Aprenda com os melhores.</h3>
+                <p class="text-text-light text-sm">
+                    Invista em sua formação e crie o seu novo ciclo com cursos e experiências relevantes.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="cursos" class="py-16 px-4 sm:px-6 lg:px-8 bg-black">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12">Para além da escola, para o mercado de trabalho!</h2>
+        <p class="text-gray-400 mb-10">
+            Você terá a chance de aprender conhecimentos úteis não apenas para a escola,
+            mas também para o mercado de trabalho.
+        </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+            <div class="flex items-center p-4 bg-navy-dark rounded-lg card-shadow">
+                <div class="w-16 h-16 mr-4 bg-gray-800 rounded-full flex items-center justify-center text-3xl text-primary-blue">💻</div>
+                <div>
+                    <h3 class="text-xl font-bold mb-1">Programação para todos</h3>
+                    <p class="text-gray-400 text-sm">
+                        Conteúdos introdutórios sobre um mercado crescente.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-center p-4 bg-navy-dark rounded-lg card-shadow">
+                <div class="w-16 h-16 mr-4 bg-gray-800 rounded-full flex items-center justify-center text-3xl text-primary-blue">🧠</div>
+                <div>
+                    <h3 class="text-xl font-bold mb-1">Uso correto de Inteligência Artificial</h3>
+                    <p class="text-gray-400 text-sm">
+                        Saiba como utilizar a IA e tirar o maior proveito dessa tecnologia.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-center p-4 bg-navy-dark rounded-lg card-shadow">
+                <div class="w-16 h-16 mr-4 bg-gray-800 rounded-full flex items-center justify-center text-3xl text-primary-blue">🛠️</div>
+                <div>
+                    <h3 class="text-xl font-bold mb-1">Hardware</h3>
+                    <p class="text-gray-400 text-sm">
+                        Aprenda sobre a importância do hardware e software.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-center p-4 bg-navy-dark rounded-lg card-shadow">
+                <div class="w-16 h-16 mr-4 bg-gray-800 rounded-full flex items-center justify-center text-3xl text-primary-blue">🎨</div>
+                <div>
+                    <h3 class="text-xl font-bold mb-1">Conhecimentos em Design UI/UX</h3>
+                    <p class="text-gray-400 text-sm">
+                        Crie interfaces atrativas e funcionais.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="py-16 px-4 sm:px-6 lg:px-8 bg-dark-bg">
+    <div class="max-w-7xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-12">
+            Projeto idealizado e colocado em prática pelos grupos
+        </h2>
+
+        <div class="flex flex-col md:flex-row justify-center items-center space-y-8 md:space-y-0 md:space-x-16">
+
+            <div class="max-w-xs">
+                <img src="~/img/logos/logosystem 1.png"
+                     alt="Logo Sandra Carvalho - Diretora de Ensino Profissional"
+                     class="w-full h-auto">
+            </div>
+
+            <div class="max-w-[150px]">
+                <img src="~/img/logos/Vector (1).png"
+                     alt="Logo de grupo abstrata"
+                     class="w-full h-auto">
+            </div>
+
+        </div>
+    </div>
+</section>

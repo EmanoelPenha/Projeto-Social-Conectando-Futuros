@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Curso";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/Cursos.css" />
+    <style>
+        .hero-bg-overlay {
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+}
+
+<!-- HERO -->
+<section id="course-hero"
+         class="hero-bg-overlay relative py-16 lg:py-24 px-4 sm:px-6 lg:px-8 h-[70vh] min-h-[500px]">
+</section>
+
+<!-- APRENDIZADO -->
+<section class="py-16 px-4 sm:px-6 lg:px-8 bg-dark-bg">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-2xl font-bold mb-8">O que você aprenderá nesse curso</h2>
+
+        <div class="bg-navy-dark border border-gray-800 rounded-xl p-8 lg:p-12">
+            <div id="course-learnings"
+                 class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 text-lg font-light">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="py-16 px-4 sm:px-6 lg:px-8 bg-dark-bg">
+    <div class="max-w-7xl mx-auto">
+        <div id="course-cta"
+             class="mt-8 bg-accent-dark-blue rounded-xl overflow-hidden shadow-2xl
+                    flex flex-col md:flex-row items-center justify-between p-4 lg:p-0">
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        window.courseSlug = "@ViewBag.Slug";
+    </script>
+
+    <script src="~/js/coursePageData.js"></script>
+    <script src="~/js/cursoPagina.js"></script>
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "O que é uma variável?",
+    "Conteudo": "Explique o conceito de variável em programação.",
+    "Autor": "Aluno X",
+    "AutorId": "",
+    "DataCriacao": "2025-01-10T14:00:00",
+    "Tags": [ "logica", "basico" ]
+  },
+  {
+    "Id": 3,
+    "Titulo": "Definir Variável",
+    "Conteudo": "Uma variável é um espaço na memória usado para armazenar dados que podem ser alterados durante a execução do programa.",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-09T16:05:50.0321377-03:00",
+    "Tags": [ "Simples", "Programação" ]
+  },
+  {
+    "Id": 4,
+    "Titulo": "Área do quadrado",
+    "Conteudo": "A área de um quadrado é calculada multiplicando o lado por ele mesmo: A = L².",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-13T11:27:26.6726398-03:00",
+    "Tags": [ "Matemática", "Básico" ]
+  },
+  {
+    "Id": 5,
+    "Titulo": "Operadores Aritméticos",
+    "Conteudo": "São símbolos usados para realizar operações matemáticas como soma (+), subtração (-), multiplicação (*) e divisão (/).",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-14T09:10:00-03:00",
+    "Tags": [ "Lógica", "Programação" ]
+  },
+  {
+    "Id": 6,
+    "Titulo": "Estrutura Condicional",
+    "Conteudo": "Estruturas condicionais permitem que o programa tome decisões, como o uso de if, else e switch.",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-14T09:20:00-03:00",
+    "Tags": [ "Lógica", "Controle de Fluxo" ]
+  },
+  {
+    "Id": 7,
+    "Titulo": "Laço de Repetição",
+    "Conteudo": "Laços de repetição executam um bloco de código várias vezes, como for, while e do-while.",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-14T09:30:00-03:00",
+    "Tags": [ "Programação", "Repetição" ]
+  },
+  {
+    "Id": 8,
+    "Titulo": "Área do Triângulo",
+    "Conteudo": "A área do triângulo é calculada por: A = (base × altura) / 2.",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-14T09:40:00-03:00",
+    "Tags": [ "Matemática", "Geometria" ]
+  },
+  {
+    "Id": 9,
+    "Titulo": "Tipo de Dados Inteiro",
+    "Conteudo": "O tipo inteiro armazena números sem parte decimal, como 1, -5 e 42.",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-14T09:50:00-03:00",
+    "Tags": [ "Programação", "Tipos de Dados" ]
+  },
+  {
+    "Id": 10,
+    "Titulo": "Algoritmo",
+    "Conteudo": "Algoritmo é uma sequência lógica e finita de passos para resolver um problema.",
+    "Autor": "emanoel.nascimentopenha@gmail.com",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-14T10:00:00-03:00",
+    "Tags": [ "Lógica", "Fundamentos" ]
+  }
+]

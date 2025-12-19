@@ -1,0 +1,108 @@
+wwwroot\css\Aula.css
+wwwroot\css\Cursos.css
+wwwroot\css\Index.css
+wwwroot\css\site.css
+wwwroot\css\Sobre.css
+wwwroot\favicon.ico
+wwwroot\img\banner\canva.png
+wwwroot\img\banner\Captura de tela 2025-11-17 200616.png
+wwwroot\img\banner\cursoedicao.png
+wwwroot\img\banner\cursoia.png
+wwwroot\img\banner\cursoprogramação.png
+wwwroot\img\banner\hard.png
+wwwroot\img\banner\Rectangle 2.png
+wwwroot\img\curso2.png
+wwwroot\img\curso4.png
+wwwroot\img\desktop-wallpaper-motherboard-ic-integrated-circuit 1.png
+wwwroot\img\IMG-20250915-WA0002 (1) 1.png
+wwwroot\img\inteligencia-artificial-ia 1.png
+wwwroot\img\logos\ChatGPT-Image-5-de-out.-de-2025_-14_01_47 1.png
+wwwroot\img\logos\logosystem 1.png
+wwwroot\img\logos\Vector (1).png
+wwwroot\img\logos\Vector.png
+wwwroot\img\orientadores\Apolo.png
+wwwroot\img\orientadores\foto (1).png
+wwwroot\img\orientadores\foto (2).png
+wwwroot\img\orientadores\foto (3).png
+wwwroot\img\orientadores\foto (4).png
+wwwroot\img\orientadores\foto.png
+wwwroot\img\orientadores\Imagem do WhatsApp de 2025-10-06 à(s) 13.44.43_5a218956 1.png
+wwwroot\img\orientadores\Imagem do WhatsApp de 2025-10-11 à(s) 20.30.21_6c0528d9.jpg
+wwwroot\img\programa-de-edicao-de-video-em-tela-de-computador 1.png
+wwwroot\img\programming-background-with-person-working-with-codes-computer-1200x800 2.png
+wwwroot\img\thubnails\1760219139756 1.png
+wwwroot\img\thubnails\57 Sem Título_20251006220650 1.png
+wwwroot\img\thubnails\arthur.png
+wwwroot\img\thubnails\daviruan.png
+wwwroot\img\thubnails\file_00000000593c61f59cfd3ee7b5ae0cff 1.png
+wwwroot\img\thubnails\Gemini_Generated_Image_01.png
+wwwroot\img\thubnails\Imagem do WhatsApp de 2025-10-14 à(s) 14.09.43_74e031f8 1.png
+wwwroot\img\thubnails\yan.png
+wwwroot\img\vecteezy_interactive-technology-environment-illustration-clip-art_48970790 1.png
+wwwroot\img\—Pngtree—happy person using laptop for_14996858 1.png
+wwwroot\js\aula.js
+wwwroot\js\aulaPagina.js
+wwwroot\js\coursePageData.js
+wwwroot\js\coursesData.js
+wwwroot\js\cursoPagina.js
+wwwroot\js\cursos.js
+wwwroot\js\navbar.js
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\js\aulaPageData.js

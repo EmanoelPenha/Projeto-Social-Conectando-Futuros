@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Cursos";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/Cursos.css" />
+}
+
+<section class="py-10 lg:py-16 px-4 sm:px-6 lg:px-8 bg-dark-bg">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between">
+
+        <div class="lg:w-1/2 flex justify-center lg:justify-start mb-10 lg:mb-0">
+            <img src="~/img/vecteezy_interactive-technology-environment-illustration-clip-art_48970790 1.png"
+                 alt="Ilustração de tecnologia"
+                 class="max-w-full h-auto w-full max-w-xs lg:max-w-md">
+        </div>
+
+        <div class="lg:w-1/2 text-center lg:text-left">
+            <h1 class="text-4xl sm:text-5xl font-extrabold">
+                Assista as aulas já <br>
+                <span class="text-primary-blue">Não perca tempo!</span>
+            </h1>
+        </div>
+    </div>
+</section>
+
+<section id="cursos" class="py-16 px-4 sm:px-6 lg:px-8 bg-dark-bg">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold mb-2">Cursos disponíveis</h2>
+        <p class="text-text-light text-lg mb-10">Explore os nossos cursos e assista agora!</p>
+
+        <!-- GRID DINÂMICO -->
+        <div id="courses-grid"
+             class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/coursesData.js"></script>
+    <script src="~/js/cursos.js"></script>
+}

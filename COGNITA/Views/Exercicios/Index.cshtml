@@ -1,0 +1,56 @@
+@model List<Questao>
+@{
+    ViewData["Title"] = "Banco de Questões";
+}
+
+
+<section class="px-6 pt-4 pb-8 max-w-5xl mx-auto">
+    <h1 class="text-3xl font-bold text-white mb-3 leading-tight">
+        Banco de Questões
+    </h1>
+
+    <form method="get" class="mb-4 flex flex-wrap gap-2 items-center">
+        <input name="termo"
+               placeholder="Buscar..."
+               class="p-2 rounded w-full bg-gray-800"
+               value="@Context.Request.Query["termo"]" />
+
+        <input name="tag"
+               placeholder="Tag"
+               class="p-2 rounded w-40 bg-gray-800"
+               value="@Context.Request.Query["tag"]" />
+
+        <select name="ordem" class="p-2 bg-gray-800 rounded">
+            <option value="recentes">Mais recentes</option>
+            <option value="antigas">Mais antigas</option>
+            <option value="titulo">Título (A–Z)</option>
+        </select>
+
+        <button class="px-4 py-2 bg-primary-blue text-white font-semibold hover:opacity-80 transition rounded">
+            Buscar
+        </button>
+
+        <a href="@Url.Action("Criar", "Exercicios")"
+           class="bg-primary-blue text-white px-4 py-2 rounded font-semibold hover:opacity-80 transition">
+            Criar
+        </a>
+    </form>
+
+
+
+
+    @if (Model == null || !Model.Any())
+    {
+        <p class="text-gray-400">Nenhuma questão cadastrada ainda.</p>
+    }
+    else
+    {
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            @foreach (var q in Model)
+            {
+                @await Html.PartialAsync("_QuestaoCard", q)
+            }
+        </div>
+    }
+
+</section>

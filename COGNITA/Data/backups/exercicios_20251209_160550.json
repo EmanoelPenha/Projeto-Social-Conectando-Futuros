@@ -1,0 +1,25 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "O que \u00E9 uma vari\u00E1vel?",
+    "Conteudo": "Explique o conceito de vari\u00E1vel em programa\u00E7\u00E3o.",
+    "Autor": "Aluno X",
+    "AutorId": null,
+    "DataCriacao": "2025-01-10T14:00:00",
+    "Tags": [
+      "logica",
+      "basico"
+    ]
+  },
+  {
+    "Id": 2,
+    "Titulo": "q",
+    "Conteudo": "kokoko",
+    "Autor": "Emanoel Vitor",
+    "AutorId": "4fe3258b-3cc7-4f32-b4ae-503b9a4d692d",
+    "DataCriacao": "2025-12-09T09:56:56.1941093-03:00",
+    "Tags": [
+      "asd,as"
+    ]
+  }
+]

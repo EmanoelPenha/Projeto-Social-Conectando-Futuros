@@ -1,0 +1,11 @@
+@model Questao
+
+<div class="p-4 rounded-xl bg-navy-dark border border-gray-700 shadow-md hover:shadow-xl transition">
+    <h2 class="text-lg font-semibold text-white mb-2">@Model.Titulo</h2>
+    <p class="text-gray-400 text-sm mb-3">@Model.Conteudo</p>
+
+    <a href="@Url.Action("Detalhe", "Exercicios", new { id = Model.Id })"
+       class="text-primary-blue font-semibold underline">
+        Ver detalhes
+    </a>
+</div>

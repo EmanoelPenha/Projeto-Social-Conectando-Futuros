@@ -1,0 +1,43 @@
+@{
+    ViewData["Title"] = "Login";
+}
+
+<section class="px-6 py-10 max-w-md mx-auto">
+
+    <div class="bg-gray-900 p-6 rounded-xl shadow-md border border-gray-700">
+
+        <h1 class="text-2xl font-bold mb-6">Login</h1>
+
+        <form method="post">
+
+            <div class="mb-4">
+                <label class="block mb-1">Email</label>
+                <input name="email" type="email"
+                       class="w-full bg-gray-800 p-2 rounded" required />
+            </div>
+
+            <div class="mb-4">
+                <label class="block mb-1">Senha</label>
+                <input name="senha" type="password"
+                       class="w-full bg-gray-800 p-2 rounded" required />
+            </div>
+
+            <button type="submit"
+                    class="w-full mt-2 bg-green-600 text-white py-2 rounded">
+                Entrar
+            </button>
+        </form>
+
+        @if (ViewBag.Erro != null)
+        {
+            <p class="text-red-400 mt-4">@ViewBag.Erro</p>
+        }
+
+        <p class="mt-4 text-sm text-gray-400">
+            Não tem conta?
+            <a href="/Auth/Registrar" class="text-green-400 underline">Registrar</a>
+        </p>
+
+    </div>
+
+</section>

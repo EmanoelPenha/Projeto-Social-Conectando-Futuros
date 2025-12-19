@@ -1,0 +1,77 @@
+﻿@{
+    ViewData["Title"] = "Sobre";
+}
+@section Styles {
+    <link rel="stylesheet" href="~/css/Sobre.css" />
+}
+
+<section class="relative h-[60vh] min-h-[400px] bg-contain bg-center"
+         style="background-image: url('/img/IMG-20250915-WA0002 (1) 1.png');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative max-w-7xl mx-auto h-full flex items-end px-4 sm:px-6 lg:px-8 pb-10 z-10">
+    </div>
+</section>
+
+<section id="sobre" class="py-16 sm:py-20 px-4">
+    <div class="max-w-7x1 mx-auto">
+        <h1 class="text-3xl sm:text-4xl lg:text-[2.2em] font-bold mb-8 tracking-wide ml-8">
+            SOBRE O PROJETO
+        </h1>
+
+        <p class="max-w-4xl text-lg lg:text-xl font-light leading-relaxed text-text-light text-left ml-8">
+            Este projeto busca criar e consolidar um ambiente digital colaborativo, administrado pelos próprios alunos,
+            dedicado à produção e ao compartilhamento de conteúdos educativos na área de Tecnologia da Informação.
+            Por meio da criação de um site e de um canal no YouTube, pretende-se fortalecer a compreensão
+            dos assuntos trabalhados no curso, incentivar o protagonismo estudantil e a autonomia dos estudantes
+            no processo de aprendizagem, além de oferecer suporte prático que os prepare para enfrentar os desafios
+            do mercado de trabalho. Assim, busca-se também ampliar o alcance do conhecimento para a comunidade
+            em geral, democratizando o acesso às informações técnicas e promovendo a inclusão digital.
+        </p>
+    </div>
+</section>
+
+<section id="cards" class="py-16 sm:py-20 bg-dark-bg px-4">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-12">
+            Invista na sua aprendizagem!
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-16">
+
+            <div class="flex flex-col items-start text-left">
+                <div class="w-16 h-16 border-2 border-primary-blue rounded-full flex justify-center items-center text-primary-blue text-2xl mb-4">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Explorar novas habilidades.</h3>
+                <p class="text-text-light text-sm font-light">
+                    Material exclusivo e para alunos, com conteúdo didático e muito mais.
+                </p>
+            </div>
+
+            <div class="flex flex-col items-start text-left">
+                <div class="w-16 h-16 border-2 border-primary-blue rounded-full flex justify-center items-center text-primary-blue text-2xl mb-4">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Adquira qualificações escolares.</h3>
+                <p class="text-text-light text-sm font-light">
+                    Aprenda conceitos e fundamentos de TI, aprofundados com base nos conteúdos e matérias do curso de Desenvolvimento de Sistemas.
+                </p>
+            </div>
+
+            <div class="flex flex-col items-start text-left">
+                <div class="w-16 h-16 bg-primary-blue rounded-full flex justify-center items-center text-white text-2xl mb-4 shadow-lg">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Aprenda com os melhores.</h3>
+                <p class="text-text-light text-sm font-light">
+                    Invista no seu futuro profissional com cursos ministrados pelos melhores alunos.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="/js/coursesData.js"></script>
+}

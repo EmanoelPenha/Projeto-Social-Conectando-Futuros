@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "O que \u00E9 uma vari\u00E1vel?",
+    "Conteudo": "Explique o conceito de vari\u00E1vel em programa\u00E7\u00E3o.",
+    "Autor": "Aluno X",
+    "DataCriacao": "2025-01-10T14:00:00",
+    "Tags": [
+      "logica",
+      "basico"
+    ]
+  }
+
+]
