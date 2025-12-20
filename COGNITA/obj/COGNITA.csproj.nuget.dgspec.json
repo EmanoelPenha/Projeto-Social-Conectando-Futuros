@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\emano\\Downloads\\teste4\\teste\\COGNITA\\COGNITA.csproj": {}
+    "C:\\Users\\emano\\Downloads\\teste4\\teste - Copia\\COGNITA\\COGNITA.csproj": {}
   },
   "projects": {
-    "C:\\Users\\emano\\Downloads\\teste4\\teste\\COGNITA\\COGNITA.csproj": {
+    "C:\\Users\\emano\\Downloads\\teste4\\teste - Copia\\COGNITA\\COGNITA.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\emano\\Downloads\\teste4\\teste\\COGNITA\\COGNITA.csproj",
+        "projectUniqueName": "C:\\Users\\emano\\Downloads\\teste4\\teste - Copia\\COGNITA\\COGNITA.csproj",
         "projectName": "COGNITA",
-        "projectPath": "C:\\Users\\emano\\Downloads\\teste4\\teste\\COGNITA\\COGNITA.csproj",
+        "projectPath": "C:\\Users\\emano\\Downloads\\teste4\\teste - Copia\\COGNITA\\COGNITA.csproj",
         "packagesPath": "C:\\Users\\emano\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\emano\\Downloads\\teste4\\teste\\COGNITA\\obj\\",
+        "outputPath": "C:\\Users\\emano\\Downloads\\teste4\\teste - Copia\\COGNITA\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -50,6 +50,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Docker.DotNet": {
+              "target": "Package",
+              "version": "[3.125.15, )"
+            },
             "Newtonsoft.Json": {
               "target": "Package",
               "version": "[13.0.4, )"

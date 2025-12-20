@@ -3,6 +3,12 @@ using COGNITA.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.WebHost.ConfigureKestrel(options =>
+{
+    options.ListenAnyIP(8080);
+});
+
+
 // Add services to the container.
 builder.Services.AddControllersWithViews(options =>
 {

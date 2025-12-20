@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("COGNITA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+145655bcc1ffbd229de8ab6092a332ddc77c5958")]
 [assembly: System.Reflection.AssemblyProductAttribute("COGNITA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("COGNITA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
